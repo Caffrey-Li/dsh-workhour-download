@@ -1,16 +1,11 @@
 {
   "name": "dsh-workhour-filler",
-  "version": "0.7.18",
-  "file": "https://caffrey-li.github.io/dsh-workhour-download/dsh-workhour-filler-0.7.18.tgz.enc",
+  "version": "0.7.19",
+  "file": "https://caffrey-li.github.io/dsh-workhour-download/dsh-workhour-filler-0.7.19.tgz",
   "channel": "https://caffrey-li.github.io/dsh-workhour-download/latest.tgz",
-  "tgz": "https://caffrey-li.github.io/dsh-workhour-download/dsh-workhour-filler-0.7.18.tgz",
-  "sha256": "5d6859830c04debf7946b3aa9a7a083ca5413d07e52f9810805b1313a681ce1b",
-  "size": 237739,
-  "releasedAt": "2026-12-02T09:36:27.335Z",
-  "notes": "工时填报 v0.7.18",
-  "enc": {
-    "salt": "no+/0bONZJU70XgYYYSF6g==",
-    "iv": "IP4XTHQbGq1Im1XM",
-    "iterations": 210000
-  }
+  "tgz": "https://caffrey-li.github.io/dsh-workhour-download/dsh-workhour-filler-0.7.19.tgz",
+  "sha256": "861c1c09afc6bde0f8962678e5e49b3cf1ea90f8c15a95f9dc6291f9261524ab",
+  "size": 237879,
+  "releasedAt": "2026-12-02T19:42:04.238Z",
+  "notes": "修复跨月日期同步的状态显示。上月未读取完整的日期显示待同步，已核实的本月可填日期仍可操作。"
 }
